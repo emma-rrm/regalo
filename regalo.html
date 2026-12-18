@@ -157,6 +157,29 @@
                 </div>
             </div>
 
+            <!-- Sección de Pistas Secretas / Refranes Crípticos -->
+            <div class="mt-8 pt-6 border-t border-amber-300/20">
+                <p class="text-[11px] sm:text-xs uppercase tracking-[0.22em] text-amber-200/80 mb-3">
+                    ¿Impaciente Amor? Te dejo una pista... 
+                </p>
+
+                <!-- Botón para sacar una pista -->
+                <button id="hintBtn" type="button"
+                    class="px-5 py-2.5 rounded-full bg-white/5 hover:bg-amber-400/20 border border-amber-300/40 text-xs sm:text-sm text-amber-100 font-medium transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer shadow-lg">
+                    🔮 Ver una pista secreta
+                </button>
+
+                <!-- Contenedor donde aparecerá el refrán -->
+                <div id="hintContainer" class="hidden mt-4 p-4 sm:p-5 rounded-2xl bg-slate-900/60 border border-amber-400/25 max-w-md mx-auto transition-all duration-500">
+                    <p id="hintCounter" class="text-[10px] uppercase tracking-[0.2em] text-rose-200/80 mb-1.5 font-semibold">
+                        Pista 1 de 8
+                    </p>
+                    <p id="hintText" class="font-serif-elegant italic text-sm sm:text-base text-gold-light leading-relaxed">
+                        "..."
+                    </p>
+                </div>
+            </div>
+
         </section>
 
         <!-- =========================================================
@@ -302,5 +325,40 @@
 
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="functions.js"></script>
+    <script>
+        // --- SISTEMA DE PISTAS SECRETAS (TECATE PA'L NORTE) ---
+        document.addEventListener("DOMContentLoaded", () => {
+            const pistasSecretas = [
+                
+                "“Es un papel digital que pesa menos que una maleta, pero te hará viajar.”",
+                
+            ];
+
+            const hintBtn = document.getElementById("hintBtn");
+            const hintContainer = document.getElementById("hintContainer");
+            const hintText = document.getElementById("hintText");
+            const hintCounter = document.getElementById("hintCounter");
+
+            let indiceActual = 0;
+
+            if (hintBtn && hintContainer && hintText) {
+                hintBtn.addEventListener("click", () => {
+                    hintContainer.classList.remove("hidden");
+                    hintText.style.opacity = "0";
+
+                    setTimeout(() => {
+                        hintText.textContent = pistasSecretas[indiceActual];
+                        hintCounter.textContent = `Pista ${indiceActual + 1} de ${pistasSecretas.length}`;
+                        hintBtn.textContent = "🔮 Ver otra pista secreta";
+
+                        indiceActual = (indiceActual + 1) % pistasSecretas.length;
+
+                        hintText.style.opacity = "1";
+                        hintText.style.transition = "opacity 0.4s ease";
+                    }, 200);
+                });
+            }
+        });
+    </script>
 </body>
 </html>
