@@ -48,7 +48,12 @@
     <div class="fixed bottom-0 right-1/4 w-96 h-96 bg-rose-700/15 rounded-full blur-3xl pointer-events-none z-0"></div>
 
     <!-- Contenedor Principal -->
-    <main class="relative z-10 flex-1 flex items-center justify-center w-full px-4 py-10 sm:py-14">
+    <main class="relative z-10 flex-1 flex flex-col items-center justify-center w-full px-4 py-10 sm:py-14 gap-6">
+
+        <!-- Reproductor Spotify Inicial -->
+        <div class="w-full max-w-2xl glass-card rounded-2xl p-2 sm:p-3 animate-reveal">
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/73ye7F9Ub51dQ3CrnCHFhr?utm_source=generator&si=30ae34a7593c4632" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
 
         <!-- =========================================================
              ESTADO 1: BLOQUEADO (Antes del 25 de diciembre 2026 00:00 CDMX)
@@ -59,7 +64,7 @@
             <div class="flex justify-center mb-5">
                 <div class="gold-ring rounded-full shadow-xl">
                     <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-gradient-to-b from-[#161f3d] to-[#0a0f22] flex flex-col items-center justify-center border border-amber-200/20">
-                        <span class="font-script text-3xl sm:text-4xl text-gold-gradient leading-none pt-1">E y A</span>
+                        <span class="font-script italic text-3xl sm:text-4xl text-gold-gradient leading-none pt-1">E y A</span>
                         <span class="text-[9px] tracking-[0.25em] text-amber-200/70 uppercase mt-0.5">Navidad 2026</span>
                     </div>
                 </div>
@@ -161,7 +166,7 @@
             <div class="flex justify-center mb-5">
                 <div class="gold-ring rounded-full">
                     <div class="w-20 h-20 rounded-full bg-[#0e152c] flex items-center justify-center">
-                        <span class="font-script text-3xl text-gold-gradient pt-1">E y A</span>
+                        <span class="font-script italic text-3xl text-gold-gradient pt-1">E y A</span>
                     </div>
                 </div>
             </div>
@@ -200,7 +205,7 @@
                             ★ Pase Especial de Navidad • Acceso Total ★
                         </span>
                         <div class="flex items-center gap-2 px-3 py-1 rounded-full bg-amber-300/10 border border-rose-200/35">
-                            <span class="font-script text-xl text-gold-gradient leading-none">E y A</span>
+                            <span class="font-script italic text-xl text-gold-gradient leading-none">E y A</span>
                             <span class="text-[10px] text-rose-100/85 uppercase tracking-widest border-l border-amber-300/30 pl-2">Edición 2027</span>
                         </div>
                     </div>
@@ -240,7 +245,7 @@
                             <p class="text-xs sm:text-sm font-semibold text-gold-light leading-snug">
                                 Amor &amp; Emmanuel Rivera Muñoz
                             </p>
-                            <p class="text-[11px] text-rose-200/80 mt-0.5">Monograma: E y A</p>
+                            <p class="text-[11px] text-rose-200/80 mt-0.5">Monograma: <span class="italic">E y A</span></p>
                         </div>
                     </div>
                 </div>
@@ -258,7 +263,7 @@
                     <div>
                         <p class="text-[10px] uppercase tracking-[0.25em] text-rose-200 font-bold">ACCESO TOTAL</p>
                         <div class="mt-2 inline-flex items-center justify-center w-14 h-14 rounded-full border border-amber-300/50 bg-gradient-to-br from-amber-300/15 to-rose-300/15">
-                            <span class="font-script text-2xl text-gold-gradient pt-1">E y A</span>
+                            <span class="font-script italic text-2xl text-gold-gradient pt-1">E y A</span>
                         </div>
                         <p class="text-[11px] text-slate-300 mt-2 font-medium">Regalo de Navidad</p>
                     </div>
@@ -281,7 +286,7 @@
                     ¡Gracias por ser mi persona favorita en el mundo, mi amor!
                 </p>
                 <p class="mt-4 text-xs sm:text-sm text-amber-200/90 font-medium tracking-wider uppercase">
-                    Con todo mi amor, Emmanuel Rivera Muñoz ❤️ • E y A
+                    Con todo mi amor, Emmanuel Rivera Muñoz ❤️ • <span class="italic">E y A</span>
                 </p>
 
                 <div class="mt-6">
